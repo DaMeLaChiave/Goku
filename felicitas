@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Estou usando chatgpt porque me ajuda</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f4; text-align: center; }
+    h1 { color: #333; }
+    a { text-decoration: none; color: blue; }
+  </style>
+</head>
+<head>
+  <meta charset="UTF-8">
+  <title>Comenta algo aí</title>
+</head>
+<body>
+  <h1>É muito mais fácil pegar ele do que ler centenas de páginas de HTML</h1>
+  <p>Por favor, não me critique</p>
+  <a href="https://www.roblox.com">Me add no roblox</a>
+  <h2>Os que tornaram a comentar</h2>
+  <div id="Comentarios"></div>
+
+  <input type="text" id="COMENTARIUM" placeholder="SCRIBE">
+  <button onclick="ALIQUOD()">ADITIONE</button>
+
+  <script>
+   function ALIQUOD() {
+   const texto = document.getElementById("COMENTARIUM").value;
+   if (texto.trim() !== "") {
+     const div = document.createElement("p");
+     div.textContent = texto;
+     document.getElementById("Comentarios").appenChild(div);
+     document.getElementById("COMENTARIUM").value = "";
+   }
+  }
+ </script>
+  <a href="#super"><button>VADO SUPER</button></a>
+
+ <h3 id="super">SETIONIS SUPER</h3>
+ <p>PAGINAM SUPER</p>
+</body>
+</html>
+</html>
